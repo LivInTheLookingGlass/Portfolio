@@ -13,3 +13,9 @@ Link Tree
 .. - Mastodon
 .. - GitHub alternatives
 .. - email?
+
+.. raw:: html
+
+   <!-- Tymeslot Inline -->
+   <div id="tymeslot-booking" data-username="liv" data-layout="column"></div>
+   <script src="https://sched.oliviaappleton.com/embed.js" async></script>
