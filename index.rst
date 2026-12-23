@@ -1,5 +1,5 @@
-Olivia Appleton-Crocker's Portfolio
-###################################
+Olivia Appleton's Portfolio
+###########################
 
 .. include:: about.rst
 
@@ -75,14 +75,14 @@ Publications
 **Achieving Causality with Physical Clocks**
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-- Sandeep S Kulkarni, **Olivia Appleton-Crocker**, Duong Nguyen
+- Sandeep S Kulkarni, **Olivia Appleton**, Duong Nguyen
 - `10.1145/3491003.3491009 <https://doi.org/10.1145/3491003.3491009>`__
 - `More details </papers/physical-clocks.html>`__
 
 **Efficient Two-Layered Monitor for Partially Synchronous Distributed Systems**
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-- Vidhya Tekken Valapil, Sandeep S Kulkarni, Eric Torng, **Olivia Appleton-Crocker**
+- Vidhya Tekken Valapil, Sandeep S Kulkarni, Eric Torng, **Olivia Appleton**
 - `10.48550/arXiv.2007.13030 <https://doi.org/10.48550/arXiv.2007.13030>`__
 - `More details </papers/physical-clocks.html>`__
 
