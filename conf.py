@@ -13,8 +13,8 @@ from sphinx.application import Sphinx
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
 project = 'Portfolio'
-copyright = '© 2025-2026, Olivia Appleton-Crocker'
-author = 'Olivia Appleton-Crocker'
+copyright = '© 2025-2026, Olivia Appleton'
+author = 'Olivia Appleton'
 rst_prolog = '''
 .. meta::
     :fediverse:creator: @LivInTheLookingGlass@transfem.social
@@ -82,7 +82,7 @@ exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store']
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#options-for-html-output
 
 html_theme = 'shibuya'
-html_title = "Olivia Appleton-Crocker's Portfolio"
+html_title = "Olivia Appleton's Portfolio"
 html_static_path = ['_static']
 html_css_files = [
     'custom.css',
