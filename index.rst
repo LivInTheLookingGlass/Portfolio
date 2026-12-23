@@ -112,6 +112,15 @@ Overpassify
 - Tools Used: Makefile, OpenStreetMap, OverpassQL, Python
 - `More details </work/major/overpassify.html>`__
 
+Meetings
+++++++++
+
+.. raw:: html
+
+   <!-- Tymeslot Inline -->
+   <div id="tymeslot-booking" data-username="liv" data-layout="column"></div>
+   <script src="https://sched.oliviaappleton.com/embed.js" async></script>
+
 .. toctree::
     :caption: Contents
     :maxdepth: 3
